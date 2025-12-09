@@ -1,54 +1,111 @@
-# 🩺 Breast Cancer Detection using Deep Learning
+Breast Cancer Detection using Deep Learning
+A Deep Learning-based web application that predicts whether a breast tumor is Malignant (cancerous) or Benign (non-cancerous).
+The goal of this project is to support early breast cancer diagnosis using automated prediction models.
 
-A deep learning project that predicts whether a tumor is **malignant** or **benign** using the **Breast Cancer Wisconsin Diagnostic Dataset** from `scikit-learn`.
-# Live WebApp
+## Live Deployment:
 https://breast-cancer-detection-priya.onrender.com
 
-## 📌 Overview
-Breast cancer is one of the most common cancers in women worldwide. Early detection can significantly improve the chances of successful treatment.  
-In this project, we build a deep learning model using **TensorFlow/Keras** to classify tumors based on various diagnostic measurements.
+## Project Features
 
----
+✔ Predicts cancer type using medical biopsy data
+✔ Compares multiple ML classifiers
+✔ Best model selected automatically
+✔ Simple and interactive web-based UI
+✔ High accuracy for clinical decision support
 
-## 📂 Dataset
-- **Source:** [Scikit-learn Breast Cancer Dataset](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html)  
-- **Samples:** 569  
-- **Features:** 30 numerical features (tumor measurements)  
-- **Target:**  
-  - `0` → Malignant  
-  - `1` → Benign  
+## Dataset Information
 
----
+Source: Scikit-learn Breast Cancer Wisconsin Dataset
 
-## 🛠️ Technologies Used
-- **Python**
-- **Pandas, NumPy** → Data manipulation
-- **Matplotlib, Seaborn** → Data visualization
-- **Scikit-learn** → Dataset loading & preprocessing
-- **TensorFlow / Keras** → Deep learning model creation
+Total Samples: 569
+Classes:
 
----
+0 → Malignant
 
-## 📊 Exploratory Data Analysis (EDA)
-Performed:
-- Data distribution analysis
-- Count plot of target classes
+1 → Benign
 
----
+Each sample contains 30 medical features such as:
+- Radius
+- Texture
+- Smoothness
+- Compactness
+- Concavity, etc.
 
-## 🤖 Model Architecture
-- **Input Layer:** 30 neurons (one per feature)
-- **Hidden Layers:** Dense layers with ReLU activation
-- **Output Layer:** 2 neuron with sigmoid activation
-- **Loss Function:** sparse_categorical_crossentropy
-- **Optimizer:** Adam
-- **Metrics:** Accuracy
+## Tools & Technologies Used
+Category	Technology
+Programming	Python
+ML Libraries	NumPy, Pandas, Scikit-Learn
+Visualization	Matplotlib, Seaborn
+Model Deployment	Flask
+Hosting	Render
+## Machine Learning Models Evaluated
+Model	Accuracy
+Logistic Regression	~76%
+Decision Tree Classifier	~96%
+XGBoost Classifier	~97%
+Random Forest Classifier	98.82% (Best Model)
 
----
+The Random Forest Classifier is selected for final deployment.
 
-## 🚀 How to Run the Project
+## Workflow of the Project
 
-1. **Clone the repository**
-```bash
-git clone https://github.com/yourusername/breast-cancer-detection.git
-cd breast-cancer-detection
+Import & explore the dataset
+
+Data cleaning (null checks, processing & scaling)
+
+EDA & feature visualization
+
+Train-Test split
+
+Train multiple ML algorithms
+
+Performance evaluation
+
+Best model selection
+
+Model saving using joblib/pickle
+
+Web-based deployment with Flask & Render
+
+📁 Project Structure
+📦 Breast Cancer Detection
+├── app.py                # Flask web application
+├── model.pkl             # Saved best ML model
+├── index.html            # Frontend UI
+├── requirements.txt      # Dependencies list
+└── README.md             # Project documentation
+
+
+
+##  Business/Medical Use Case
+
+Helps radiologists in quick diagnosis
+
+Supports early decision-making
+
+Useful for hospitals, clinics, healthcare AI systems
+
+##### Disclaimer: This project is for educational purposes only and not a substitute for clinical diagnosis.
+
+## Model Output
+
+Prediction displayed as:
+
+Benign → Non-cancerous tumor
+
+Malignant → Cancerous tumor
+
+## Conclusion
+
+The model achieved excellent performance with 98.82% accuracy using Random Forest.
+This demonstrates how AI can greatly improve cancer detection and save lives through early screening.
+
+ ## Author
+
+Priya Sharma
+BTech CSE 
+3rd Year student
+ML and Data Science Enthusiast
+E-mail: priyaax21@gmail.com
+Linkedin: https://www.linkedin.com/in/priya-vashishth-1790512b2/
+
